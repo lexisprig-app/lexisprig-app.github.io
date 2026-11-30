@@ -135,7 +135,8 @@ const translations = {
       support: "应用支持",
       privacy: "隐私政策",
       terms: "使用条款",
-      accessibility: "无障碍声明"
+      accessibility: "无障碍声明",
+      catalog: "全部产品与开源项目"
     },
     supportPage: {
       kicker: "应用支持与常见问题",
@@ -344,7 +345,8 @@ const translations = {
       support: "Support",
       privacy: "Privacy Policy",
       terms: "Terms of Use",
-      accessibility: "Accessibility"
+      accessibility: "Accessibility",
+      catalog: "All products and open-source projects"
     },
     supportPage: {
       kicker: "App Support & FAQ",
@@ -539,6 +541,10 @@ function applyLanguage(lang, persist = false) {
   // Constraint 2: Synchronize both standard lang attribute and data-lang for separated CSS styling
   document.documentElement.lang = currentLang === "zh" ? "zh-Hans" : "en";
   document.documentElement.dataset.lang = currentLang;
+
+  document.querySelectorAll("[data-href-en][data-href-zh]").forEach((link) => {
+    link.setAttribute("href", currentLang === "zh" ? link.dataset.hrefZh : link.dataset.hrefEn);
+  });
 
   // Apply text translations
   const dict = translations[currentLang];
