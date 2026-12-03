@@ -154,7 +154,10 @@ const translations = {
       s4Title: "4. 购买与数据访问",
       s4P1: "首发会员方案包括月度订阅、年度订阅和永久解锁。价格因 App Store 国家或地区而异，具体价格、币种和试用资格以购买前显示为准。高级会员解锁今日新词学习、记忆曲线复习、最近错题复习、进阶轮次和新的本地 AI 学习内容；免费用户可查看、编辑已保存词卡及已有生成内容，查看学习记录、复习历史与统计，并备份或导出，但不能开始新词学习或复习。",
       s4P2: "符合 Apple 条件且购买页提供优惠时，月度方案可含 7 天试用，年度方案可含 1 个月试用。两者属于同一订阅组，每位用户只能兑换一次订阅试用优惠；具体资格、当地价格和续订条件以购买确认页为准。订阅会自动续费，除非至少在当前周期结束前 24 小时关闭自动续订；可在 Apple 账户设置中管理或取消。永久解锁为一次性购买，不会续费。网站不收款，也不会收到你的支付卡信息。会员到期不会删除已保存内容，但不能开始或继续新词学习或复习。",
-      s5Title: "5. 联系我们",
+      s6Title: "5. 从一张照片开始学习词汇",
+      s6P1: "先在「设置 → 学习语种」选择要学的语言和熟悉的释义语言，再拍下身边一个具体场景。打开场景卡，查看识别出的词条、例句和朗读；你可以按场景理解单词，而不只是背孤立词表。",
+      s6P2: "需要练习时，可从场景卡进入学习或复习，听例句、回忆词义，再查看解释。以后想新增学习语种，可以在设置里添加；拾词贴会为已有场景补齐对应词条，不必重新拍照。",
+      s5Title: "6. 联系我们",
       s5P1: "如果以上说明未能解决你的问题，或你有任何功能建议与反馈，欢迎发送邮件至："
     },
     privacyPage: {
@@ -364,7 +367,10 @@ const translations = {
       s4Title: "4. Purchases & Access to Your Library",
       s4P1: "Launch plans include a monthly subscription, yearly subscription, and lifetime unlock. Prices vary by App Store country or region; the applicable localized price, currency, and trial eligibility are shown before purchase. Premium unlocks new-word study, daily and spaced review, recent-mistake review, advanced rounds, and new on-device AI learning content. Free users can view and edit saved cards and existing generated content, view study records, review history, and statistics, and back up or export their library, but cannot start new-word study or reviews.",
       s4P2: "When offered by Apple and available to you, the monthly plan may include a 7-day trial and the yearly plan a 1-month trial. Both plans belong to the same subscription group, so each customer can redeem only one introductory subscription offer. Apple shows your trial eligibility, local price, and renewal terms before purchase. Subscriptions renew automatically unless auto-renew is turned off at least 24 hours before the current period ends; manage or cancel in your Apple Account settings. Lifetime access is a one-time purchase and does not renew. We do not accept payments on this website or receive your payment card details. Saved content remains available after membership expires, but you cannot start or continue new-word study or reviews.",
-      s5Title: "5. Contact Us",
+      s6Title: "5. Start learning vocabulary from one photo",
+      s6P1: "First choose the languages you want to learn and your preferred explanation language in Settings → Learning Languages. Then photograph a concrete scene around you. Open its scene card to review the vocabulary entries, examples, and audio; learn each word in the context of a place you know instead of relying only on isolated lists.",
+      s6P2: "When you are ready to practice, start a learning or review session from the scene card. Listen to an example, recall the word, and check the explanation. If you add another learning language later in Settings, LexiSprig can fill in entries for existing scenes without asking you to take the photos again.",
+      s5Title: "6. Contact Us",
       s5P1: "Still have questions or feedback? Reach us anytime by email at:"
     },
     privacyPage: {
