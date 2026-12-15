@@ -430,52 +430,52 @@ const translations = {
 const pageMeta = {
   home: {
     zh: {
-      title: "拾词贴 LexiSprig — 把外语放回真实生活，看见就能说出口",
-      description: "拍下眼前的生活场景，把照片中的事物变成多语词卡和场景短文，在真实语境里积累表达。"
+      title: "拾词贴 LexiSprig — 拍照学外语单词、实景词卡与多语场景短文学习应用指南",
+      description: "拾词贴 LexiSprig 是一款面向 iOS 的实景多语学习应用，支持通过拍摄日常照片生成多语单词卡、实用例句与场景短文，配合本地离线 AI 识别、发音朗读、间隔复习与可选 iCloud 备份，让你把真实生活变成随时可练的词汇库，告别枯燥死记硬背，在真实语境中自然积累外语表达。"
     },
     en: {
-      title: "LexiSprig — Bring Languages Back to Real Life. Say What You See.",
-      description: "Turn the scenes around you into multilingual word cards and short passages, then learn how vocabulary works in real context."
+      title: "LexiSprig — Photo Vocabulary Cards and Multilingual Study",
+      description: "LexiSprig turns real-life photos into multilingual vocabulary cards, example sentences, and short passages on iOS, with offline AI and spaced review."
     }
   },
   support: {
     zh: {
-      title: "应用支持 — 拾词贴 LexiSprig",
-      description: "了解拾词贴的多语种设置、本地 AI 模型下载、灵感树洞联动与 iCloud 备份。"
+      title: "应用支持与常见问题解答指南 — 拾词贴 LexiSprig 多语实景词汇本官方帮助",
+      description: "查看拾词贴 LexiSprig 官方应用支持与常见问题解答，深入了解多语种学习设置、拍照生成单词卡与场景短文、词卡复习节奏安排、本地离线 AI 模型下载与管理、灵感树洞跨应用联动、iCloud 云端备份与数据导出方法，以及通过邮件联系开发者支持团队获取一对一帮助与反馈建议的详细方式。"
     },
     en: {
-      title: "Support — LexiSprig",
-      description: "Get help with LexiSprig multilingual preferences, Local AI model downloads, InspirationDraft handoff, and iCloud backup."
+      title: "Support & FAQ — LexiSprig Multilingual Vocabulary App",
+      description: "Get help with LexiSprig multilingual settings, photo card creation, Local AI model downloads, InspirationDraft handoff, iCloud backup, and direct support."
     }
   },
   privacy: {
     zh: {
-      title: "隐私政策 — 拾词贴 LexiSprig",
-      description: "拾词贴隐私政策：了解本地词卡存储、离线 AI 模型下载与 iCloud 备份。"
+      title: "隐私政策与本地数据保护说明 — 拾词贴 LexiSprig 多语实景词汇本官方政策",
+      description: "阅读拾词贴 LexiSprig 隐私政策，详细了解应用如何在设备本地安全保存照片、单词卡与学习记录，如何通过离线本地 AI 处理学习内容而不上传云端服务器，以及可选 iCloud 同步备份、本地数据导出和 Apple App Store 应用内购买与订阅服务的隐私保护与数据处理原则。"
     },
     en: {
-      title: "Privacy Policy — LexiSprig",
-      description: "LexiSprig Privacy Policy: on-device vocabulary storage, offline AI model downloads, and iCloud backup."
+      title: "Privacy Policy — LexiSprig On-Device Vocabulary App",
+      description: "Read the LexiSprig Privacy Policy to learn how the app handles on-device photos, vocabulary cards, offline Local AI, optional iCloud sync, and purchases."
     }
   },
   terms: {
     zh: {
-      title: "使用条款 — 拾词贴 LexiSprig",
-      description: "拾词贴使用条款：说明 Apple 标准许可、用户内容责任与本地 AI 生成内容提示。"
+      title: "使用条款与会员订阅规则说明 — 拾词贴 LexiSprig 多语实景词汇本服务协议",
+      description: "阅读拾词贴 LexiSprig 使用条款，全面了解免费词卡管理与高级会员学习复习权益的区别、免费试用与自动续费订阅规则、App Store 购买与订阅管理流程、Apple 标准最终用户许可协议适用范围，以及用户拍摄内容责任和本地 AI 生成语言学习内容的相关使用条件、免责声明与注意事项。"
     },
     en: {
-      title: "Terms of Use — LexiSprig",
-      description: "LexiSprig Terms of Use covering the Apple Standard EULA, user content, and Local AI output."
+      title: "Terms of Use — LexiSprig Subscriptions & App License",
+      description: "Read the LexiSprig Terms of Use covering free and Premium features, subscriptions, App Store billing, the Apple Standard EULA, and Local AI output."
     }
   },
   accessibility: {
     zh: {
-      title: "无障碍声明 — 拾词贴 LexiSprig",
-      description: "拾词贴无障碍声明：支持 VoiceOver 旁白、动态字体、深浅色高对比度语义色与多感官学习辅助。"
+      title: "无障碍声明与辅助功能支持 — 拾词贴 LexiSprig 多语实景词汇本官方说明",
+      description: "阅读拾词贴 LexiSprig 无障碍声明，全面了解应用对 VoiceOver 旁白朗读、系统动态字体缩放、深浅色高对比度语义配色、语音控制、切换控制与多感官学习辅助功能的支持情况，同时查看当前适用范围说明以及遇到无障碍使用障碍时的反馈联系渠道，帮助每位学习者顺畅高效地学习外语。"
     },
     en: {
-      title: "Accessibility — LexiSprig",
-      description: "LexiSprig Accessibility Statement covering VoiceOver support, Dynamic Type scaling, adaptive high-contrast colors, and assistive feedback."
+      title: "Accessibility Statement — LexiSprig iOS Language App",
+      description: "Read the LexiSprig Accessibility Statement detailing VoiceOver support, Dynamic Type scaling, high-contrast colors, Voice Control, and support contact."
     }
   }
 };
