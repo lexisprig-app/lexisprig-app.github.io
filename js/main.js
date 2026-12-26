@@ -40,7 +40,7 @@ const translations = {
       p2Desc: "随手拍下早餐、街景与桌边小物，自动抠出透明贴纸，还能一键把场景图与短文送入灵感树洞写下你的故事。",
       p1Badge: "「同时学两门外语，每天在几个 App 间来回切」",
       p1Title: "同一场景同步学多语，不用再切来切去",
-      p1Desc: "多选你想学的语种、单选你最习惯的解释语种，在一张照片里同时掌握英、日、中表达，各自拥有独立记忆曲线。"
+      p1Desc: "从 15 种学习语种中多选（例如英语、日语、泰语），并单选一种偏好的解释语种；同一张照片下可学习各语种表达，各自拥有独立记忆曲线。"
     },
     section3: {
       kicker: "你是否也常觉得：外语留在书本里，一回到生活就不知道怎么表达？",
@@ -71,9 +71,9 @@ const translations = {
       title: "同一个场景同步学多语，你不必再切来切去",
       lead: "想同时把英语和日语捡起来，却总在不同词典和背词软件里重复折腾？在同一个生活画面里，一次拍下就能同步积累多门语言：",
       point1Title: "「学习语种（多选）」与「解释语种（单选）」彻底解耦",
-      point1Desc: "可同时勾选英语、日语、中文作为学习目标，并指定你最熟悉的单一母语作为释义语言，认知负担更轻。",
-      point2Title: "一景多语并列切换，历史词卡自动补齐",
-      point2Desc: "同一张实景图下可查看各语种词条与例句；新增学习语种后，旧卡片会排入队列补齐缺少的语种内容。",
+      point1Desc: "可从 15 种学习语种中同时勾选多个目标语种，例如英语、日语、泰语，并指定一种熟悉的语言作为释义语言，认知负担更轻。",
+      point2Title: "一景多语并列切换，新增语种按需选择是否补全旧卡",
+      point2Desc: "同一张实景图下可查看各语种词条与例句。例如准备去泰国旅行时新增泰语，可选择用可用模型补全已有词卡，或仅应用于新词卡，让已有词卡保持不变，不必重新拍照。并非所有模型均支持全部语种。",
       point3Title: "三阶段渐进复习与语种独立 FSRS 记忆曲线",
       point3Desc: "通过「带图巩固 → 打乱检阅 → 藏图盲测」逐步脱离画面提示；每个语种独立计算记忆衰减曲线与复习排程，互不干扰。"
     },
@@ -156,7 +156,7 @@ const translations = {
       s4P2: "符合 Apple 条件且购买页提供优惠时，月度方案可含 7 天试用，年度方案可含 1 个月试用。两者属于同一订阅组，每位用户只能兑换一次订阅试用优惠；具体资格、当地价格和续订条件以购买确认页为准。订阅会自动续费，除非至少在当前周期结束前 24 小时关闭自动续订；可在 Apple 账户设置中管理或取消。永久解锁为一次性购买，不会续费。网站不收款，也不会收到你的支付卡信息。会员到期不会删除已保存内容，但不能开始或继续新词学习或复习。",
       s6Title: "5. 从一张照片开始学习词汇",
       s6P1: "先在「设置 → 学习语种」选择要学的语言和熟悉的释义语言，再拍下身边一个具体场景。打开场景卡，查看识别出的词条、例句和朗读；你可以按场景理解单词，而不只是背孤立词表。",
-      s6P2: "需要练习时，可从场景卡进入学习或复习，听例句、回忆词义，再查看解释。以后想新增学习语种，可以在设置里添加；拾词贴会为已有场景补齐对应词条，不必重新拍照。",
+      s6P2: "需要练习时，可从场景卡进入学习或复习，听例句、回忆词义，再查看解释。以后想新增学习语种，例如准备去泰国旅行时在设置里添加泰语并保留熟悉的解释语种，可选择用可用模型补全已有词卡，或仅应用于新词卡，让已有词卡保持不变，不必重新拍照。并非所有模型均支持全部语种。",
       s5Title: "6. 联系我们",
       s5P1: "如果以上说明未能解决你的问题，或你有任何功能建议与反馈，欢迎发送邮件至："
     },
@@ -253,7 +253,7 @@ const translations = {
       p2Desc: "Capture your morning coffee, street corners, or desk objects as subject stickers—and send photos plus passages straight to InspirationDraft to write your own stories.",
       p1Badge: "“Studying two languages means constantly switching apps”",
       p1Title: "Learn Multiple Languages in One Scene Without Switching Apps",
-      p1Desc: "Choose multiple learning languages and one explanation language you trust. Master English, Japanese, and Chinese under one photo with independent memory curves."
+      p1Desc: "Choose multiple languages from 15 learning languages—such as English, Japanese, or Thai—and one preferred explanation language. Learn each language under one photo with independent memory curves."
     },
     section3: {
       kicker: "Ever feel like your vocabulary stays in textbooks—and vanishes in real life?",
@@ -284,9 +284,9 @@ const translations = {
       title: "Learn Multiple Languages in One Scene—Without Switching Back and Forth",
       lead: "Trying to keep up with both English and Japanese, only to waste time jumping between dictionaries? Capture a scene once and build all your target languages together:",
       point1Title: "Multiple Learning Languages and a Single Explanation Language",
-      point1Desc: "Select English, Japanese, and Chinese simultaneously as learning targets while keeping all definitions and AI feedback in your single preferred explanation language.",
-      point2Title: "Side-by-Side Language Cards",
-      point2Desc: "Review words from the same photo together. When you add a learning language, missing entries are queued for generation.",
+      point1Desc: "Select multiple targets from 15 learning languages, such as English, Japanese, or Thai, while keeping all definitions and AI feedback in one familiar explanation language.",
+      point2Title: "Side-by-Side Language Cards, With Optional Completion for Existing Cards",
+      point2Desc: "Review words and example sentences from the same photo side by side. When adding a language, such as Thai for an upcoming trip, you can optionally use an available model to complete existing cards, or apply it to new cards only so existing cards stay unchanged, with no need to retake photos. Not every model supports every language.",
       point3Title: "3-Stage Review & Independent Per-Language FSRS Memory Curves",
       point3Desc: "Progress through With Photo, Shuffled, and Hidden Photo recall stages. Each language tracks its own retention curve and review schedule independently."
     },
@@ -369,7 +369,7 @@ const translations = {
       s4P2: "When offered by Apple and available to you, the monthly plan may include a 7-day trial and the yearly plan a 1-month trial. Both plans belong to the same subscription group, so each customer can redeem only one introductory subscription offer. Apple shows your trial eligibility, local price, and renewal terms before purchase. Subscriptions renew automatically unless auto-renew is turned off at least 24 hours before the current period ends; manage or cancel in your Apple Account settings. Lifetime access is a one-time purchase and does not renew. We do not accept payments on this website or receive your payment card details. Saved content remains available after membership expires, but you cannot start or continue new-word study or reviews.",
       s6Title: "5. Start learning vocabulary from one photo",
       s6P1: "First choose the languages you want to learn and your preferred explanation language in Settings → Learning Languages. Then photograph a concrete scene around you. Open its scene card to review the vocabulary entries, examples, and audio; learn each word in the context of a place you know instead of relying only on isolated lists.",
-      s6P2: "When you are ready to practice, start a learning or review session from the scene card. Listen to an example, recall the word, and check the explanation. If you add another learning language later in Settings, LexiSprig can fill in entries for existing scenes without asking you to take the photos again.",
+      s6P2: "When you are ready to practice, start a learning or review session from the scene card. Listen to an example, recall the word, and check the explanation. If you add a language later in Settings, such as Thai for a trip while keeping your familiar explanation language, you can optionally use an available model to complete existing cards, or apply it to new cards only so existing cards stay unchanged, and you do not need to retake photos. Not every model supports every language.",
       s5Title: "6. Contact Us",
       s5P1: "Still have questions or feedback? Reach us anytime by email at:"
     },
