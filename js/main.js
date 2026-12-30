@@ -141,7 +141,7 @@ const translations = {
     supportPage: {
       kicker: "应用支持与常见问题",
       title: "需要帮助？我们随时为你解答",
-      updated: "支持邮箱：breet.jia@gmail.com",
+      updated: "支持邮箱：ming2025tech@gmail.com",
       s1Title: "1. 如何设置多个学习语种与解释语种？",
       s1P1: "前往「设置 → 学习语种」，从 15 种学习语种（例如英语、日语、泰语）中选择要学习的语言。释义语言和朗读语音可分别设置。",
       s1P2: "新增学习语种时，可以选择使用可用模型补全已有词卡，或仅应用于新词卡，不需要重新拍照。",
@@ -358,7 +358,7 @@ const translations = {
     supportPage: {
       kicker: "App Support & FAQ",
       title: "Need Help? Here Are Answers to Common Questions",
-      updated: "Support Email: breet.jia@gmail.com",
+      updated: "Support Email: ming2025tech@gmail.com",
       s1Title: "1. How do I configure multiple learning languages and my explanation language?",
       s1P1: "In Settings → Learning Languages, choose from 15 learning languages, such as English, Japanese, or Thai. Set the explanation language and spoken voice separately.",
       s1P2: "When adding a learning language, choose whether to complete existing cards using an available model or use it only for new cards. No need to retake photos.",
