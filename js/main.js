@@ -162,6 +162,7 @@ const translations = {
       s6P3: "高级会员在进行复习时，如果某道题（例如填空题）提示暂时无法核对，可选择「跳过此词」继续完成其他题目。跳过的词仍未完成并待继续复习，原复习计划保持不变，不记为答错，也不计入评分；跳过并不代表已掌握或永久移除，也不是手动修改复习计划。",
       s6P4: "例如，想把旅行点餐相关词汇串联成一段简短的双人对话，可前往「设置 → 词卡短文偏好 → 内容类型」选择「对话」，再在有可用且兼容的模型并具备高级会员资格时生成或重新生成词卡短文。已有短文不会自动改写，复习中的填空题也不会受此偏好影响。",
       s6P5: "例如，在旅行词卡里只记得某个词的释义时，可在词库底部的搜索栏输入该释义，检索现有词库中的单词、释义、例句和标签。结果会按场景分组显示匹配的词卡；点击词卡即可查看确认，清空搜索后即可恢复原列表。此搜索仅匹配已有词库内容，不支持联网搜索、语义搜索或找回已删除的内容。",
+      s6P6: "在拾词贴 3.1.0 中，想收听已有词卡短文并跟读某个表达时，轻点扬声器图标即可开始朗读；播放期间点击暂停，再点击播放即可从暂停处继续。这适合反复听读同一句口语表达。可用的系统朗读语音取决于语言和设备，若暂时无法朗读请检查设备语音设置，不保证所有语音均可离线使用。",
       s5Title: "6. 联系我们",
       s5P1: "如果以上说明未能解决你的问题，或你有任何功能建议与反馈，欢迎发送邮件至："
     },
@@ -380,6 +381,7 @@ const translations = {
       s6P3: "During a Premium review session, if a question, such as a fill-in-the-blank prompt, says it cannot be checked right now, choose Skip this word to continue with the other questions. The skipped word stays unfinished and due for review on its original schedule. It is not marked wrong or scored, and skipping does not mark it as mastered, remove it permanently, or manually change your review schedule.",
       s6P4: "For example, to turn travel ordering vocabulary into a short two-person dialogue, go to Settings → Card story preferences → Text type and select Dialogue. Then, with an available compatible model and a Premium membership, generate or regenerate the card story. Existing passages are not automatically changed, and review fill-in-the-blank exercises are unaffected.",
       s6P5: "For example, if you only remember a meaning from your travel cards, type it into the search bar at the bottom of your library to search existing words, meanings, examples, and tags. Matching cards are shown grouped by scene; tap a card to check it, and clear the search to restore the full list. This search only matches existing library items and does not support network search, semantic search, or recovering deleted cards.",
+      s6P6: "In LexiSprig 3.1.0, to listen to an existing card story and repeat a spoken phrase, tap the speaker icon to start playback. Tap pause while playing, then tap play to resume from where you paused. Available speech voices depend on your language and device, so check your device voice settings if playback is unavailable. Offline voice availability varies by device and language.",
       s5Title: "6. Contact Us",
       s5P1: "Still have questions or feedback? Reach us anytime by email at:"
     },
